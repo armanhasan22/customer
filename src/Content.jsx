@@ -26,12 +26,12 @@ const Content = () => {
     setResolved([...resolved, ticket]);
     setTasks(tasks.filter(t => t.id !== ticket.id));
     setTickets(tickets.filter(t => t.id !== ticket.id));
-    toast("Added to resolved tasks")
-};
+    toast("Added to resolved tasks");
+  };
 
   return (
     <div className="space-y-10">
-      <Banner inProgressCount={tasks.length} resolvedCount={resolved.length} />
+      {/* <Banner inProgressCount={tasks.length} resolvedCount={resolved.length} /> */}
       <div className="grid grid-cols-1 lg:grid-cols-[2fr_1fr] gap-15 p-4">
         <CustomerTickets tickets={tickets} onClick={moveToTasks} />
         <Status tasks={tasks} resolved={resolved} onComplete={completeTask} />
