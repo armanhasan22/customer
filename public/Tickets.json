@@ -1,0 +1,137 @@
+[
+  {
+    "id": "1001",
+    "title": "Login failure on mobile app",
+    "description": "Customer unable to log in using iOS app version 3.2.1.",
+    "customer": "Ayesha Rahman",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-26"
+  },
+  {
+    "id": "1002",
+    "title": "Billing discrepancy for August",
+    "description": "Invoice shows duplicate charges for premium support.",
+    "customer": "Rafiq Chowdhury",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdAt": "2025-09-25"
+  },
+  {
+    "id": "1003",
+    "title": "Feature request: Dark mode",
+    "description": "Customer requests dark mode for desktop dashboard.",
+    "customer": "Nusrat Jahan",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-09-24"
+  },
+  {
+    "id": "1004",
+    "title": "Error 500 on checkout",
+    "description": "Server error occurs when trying to complete purchase.",
+    "customer": "Tanvir Alam",
+    "priority": "Critical",
+    "status": "Open",
+    "createdAt": "2025-09-26"
+  },
+  {
+    "id": "1005",
+    "title": "Account locked after password reset",
+    "description": "Customer reset password but now account is inaccessible.",
+    "customer": "Shamima Akter",
+    "priority": "High",
+    "status": "Resolved",
+    "createdAt": "2025-09-23"
+  },
+  {
+    "id": "TKT-1006",
+    "title": "Unable to upload profile picture",
+    "description": "Upload fails with 'unsupported format' error.",
+    "customer": "Mahfuz",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-25"
+  },
+  {
+    "id": "1007",
+    "title": "Subscription not renewing automatically",
+    "description": "Auto-renewal failed despite valid payment method.",
+    "customer": "Farzana Kabir",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-26"
+  },
+  {
+    "id": "1008",
+    "title": "App crashes on launch",
+    "description": "Android app crashes immediately after opening.",
+    "customer": "Imran ",
+    "priority": "Critical",
+    "status": "Open",
+    "createdAt": "2025-09-27"
+  },
+  {
+    "id": "1009",
+    "title": "Incorrect timezone in dashboard",
+    "description": "User's dashboard shows GMT instead of BST.",
+    "customer": "Lubna Haque",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2025-09-22"
+  },
+  {
+    "id": "1010",
+    "title": "Missing order confirmation email",
+    "description": "Customer did not receive confirmation after placing order.",
+    "customer": "Jahidul Islam",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-26"
+  },
+  {
+    "id": "1011",
+    "title": "Live chat not loading",
+    "description": "Support chat widget fails to initialize on homepage.",
+    "customer": "Rehana Sultana",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-25"
+  },
+  {
+    "id": "1012",
+    "title": "Refund request for canceled order",
+    "description": "Customer canceled order but refund not processed.",
+    "customer": "Kamal Uddin",
+    "priority": "Medium",
+    "status": "Pending",
+    "createdAt": "2025-09-24"
+  },
+  {
+    "id": "1013",
+    "title": "Two-factor authentication not working",
+    "description": "Verification code not received via SMS.",
+    "customer": "Mim Rahman",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-26"
+  },
+  {
+    "id": "1014",
+    "title": "Broken link in welcome email",
+    "description": "Signup email contains non-functional dashboard link.",
+    "customer": "Arif Mahmud",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2025-09-23"
+  },
+  {
+    "id": "1015",
+    "title": "Delayed push notifications",
+    "description": "Customer receives alerts several hours late.",
+    "customer": "Sadia Noor",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-26"
+  }
+]
